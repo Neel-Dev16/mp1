@@ -1,0 +1,5 @@
+@mixin container($max: 1100px) {
+    width: min(92%, #{$max});
+    margin-inline: auto;
+  }
+  

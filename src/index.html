@@ -1,13 +1,256 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta http-equiv="x-ua-compatible" content="ie=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>MP1</title>
-    </head>
-    <body>
-        <h1>Hello World! Welcome to MP1!</h1>
-        <img src="assets/image.jpg">
-    </body>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lionel Messi</title>
+    <script src="./js/main.js" defer></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header id="top" class="site-header" role="banner">
+      <nav class="nav" aria-label="Primary">
+        <a class="logo" href="#home" aria-label="Home">
+          <img class="logo__img" src="./assets/img/logo-messi-1.png" alt="Messi logo" />
+        </a>
+        <div class="nav__menu" id="navMenu">
+          <a href="#home" data-section="#home">Home</a>
+          <a href="#about" data-section="#about">Records</a>
+          <a href="#highlights" data-section="#highlights">Highlights</a>
+          <a href="#legacy" data-section="#legacy">Legacy</a>
+          <a href="#video" data-section="#video">Video</a>
+          <a href="#contact" data-section="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="section section--hero" aria-label="Home">
+        <div class="hero__inner">
+          <h1 class="hero__title">Lionel Messi</h1>
+          <p class="hero__tagline">Greatest of All Time</p>
+        </div>
+      </section>
+
+      <section id="about" class="section section--teams" aria-label="Teams &amp; Stats">
+        <h2 class="section__title section__title--center">Teams &amp; Stats</h2>
+        <div class="team-grid">
+          <article class="team-card">
+            <img class="team-card__logo" src="./assets/img/logos/barcelona.svg" alt="FC Barcelona logo" />
+            <h3 class="team-card__name">FC Barcelona</h3>
+            <ul class="team-card__stats">
+              <li><span>Matches</span><strong>778</strong></li>
+              <li><span>Goals</span><strong>672</strong></li>
+              <li><span>Assists</span><strong>269</strong></li>
+              <li><span>Titles</span><strong>35</strong></li>
+            </ul>
+          </article>
+
+          <article class="team-card">
+            <img class="team-card__logo" src="./assets/img/logos/argentina.svg" alt="Argentina logo" />
+            <h3 class="team-card__name">Argentina</h3>
+            <ul class="team-card__stats">
+              <li><span>Caps</span><strong>194</strong></li>
+              <li><span>Goals</span><strong>114</strong></li>
+              <li><span>Assists</span><strong>59</strong></li>
+              <li><span>Titles</span><strong>6</strong></li>
+            </ul>
+          </article>
+
+          <article class="team-card">
+            <img class="team-card__logo" src="./assets/img/logos/psg.svg" alt="Paris Saint-Germain logo" />
+            <h3 class="team-card__name">PSG</h3>
+            <ul class="team-card__stats">
+              <li><span>Matches</span><strong>75</strong></li>
+              <li><span>Goals</span><strong>32</strong></li>
+              <li><span>Assists</span><strong>34</strong></li>
+              <li><span>Titles</span><strong>3</strong></li>
+            </ul>
+          </article>
+
+          <article class="team-card">
+            <img class="team-card__logo" src="./assets/img/logos/miami.svg" alt="Inter Miami CF logo" />
+            <h3 class="team-card__name">Inter Miami</h3>
+            <ul class="team-card__stats">
+              <li><span>Matches</span><strong>76</strong></li>
+              <li><span>Goals</span><strong>64</strong></li>
+              <li><span>Assists</span><strong>31</strong></li>
+              <li><span>Titles</span><strong>2</strong></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="highlights" class="section section--highlights" aria-label="Highlights">
+        <h2 class="section__title section__title--center">Highlights</h2>
+
+        <div class="carousel" data-carousel tabindex="0" aria-roledescription="carousel">
+          <button class="carousel__control carousel__control--prev" aria-label="Previous slide" data-prev>‹</button>
+
+          <div class="carousel__track" data-track>
+            <article class="slide slide--split" aria-roledescription="slide">
+              <div class="slide__content">
+                <div class="slide__text">
+                  <h3>Ballon d’Or</h3>
+                  <p>Record <strong>8</strong> awards — sustained excellence over years.</p>
+                </div>
+                <div class="slide__media">
+                  <img src="./assets/img/highlights/1.jpeg" alt="Messi holding the Ballon d’Or" />
+                </div>
+              </div>
+            </article>
+
+            <article class="slide slide--split" aria-roledescription="slide">
+              <div class="slide__content">
+                <div class="slide__text">
+                  <h3>Playmaker</h3>
+                  <p>Elite vision and final pass, creating chances consistently.</p>
+                </div>
+                <div class="slide__media">
+                  <img src="./assets/img/highlights/2.jpg" alt="Messi threading an assist" />
+                </div>
+              </div>
+            </article>
+
+            <article class="slide slide--split" aria-roledescription="slide">
+              <div class="slide__content">
+                <div class="slide__text">
+                  <h3>Champion</h3>
+                  <p>Domestic, continental and international honors across eras.</p>
+                </div>
+                <div class="slide__media">
+                  <img src="./assets/img/highlights/3.jpg" alt="Messi lifting a trophy" />
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button class="carousel__control carousel__control--next" aria-label="Next slide" data-next>›</button>
+          <div class="carousel__dots" aria-hidden="true" data-dots></div>
+        </div>
+      </section>
+
+      <section id="legacy" class="section section--legacy" aria-label="Legacy">
+        <div class="legacy__scrim">
+          <div class="legacy__inner">
+            <h2 class="section__title section__title--light">Legacy</h2>
+            <p class="legacy__text">
+              A career that redefined the game crafted with vision, balance, and relentless consistency.</p>
+              <p class="legacy__text">From Rosario to the world Records, Titles, Memories
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="video" class="section section--video" aria-label="Featured Video">
+        <h2 class="section__title section__title--center">Video Highlights</h2>
+        <div class="video-bg">
+          <video
+            class="video-bg__media"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+            poster="./assets/img/video-poster.jpg"
+          >
+            <source src="./assets/video/messi.mp4" type="video/mp4" />
+            Your browser does not support HTML5 video.
+          </video>
+
+          <div class="video-bg__scrim"></div>
+
+          <div class="video-bg__caption">
+            <h2>Seconds that shaped an era</h2>
+            <p>Balance, acceleration, finish—repeat</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section--contact" aria-label="Connect">
+        <h2 class="section__title">Connect</h2>
+        <p class="contact__tag">Follow along on social</p>
+
+        <div class="social">
+          <a class="social__link social__link--ig" href="#" aria-label="Instagram">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a class="social__link social__link--x" href="#" aria-label="X (Twitter)">
+            <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+          </a>
+          <a class="social__link social__link--yt" href="#" aria-label="YouTube">
+            <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="contact__actions">
+          <button class="btn btn--primary" data-open-modal="#contactModal">Contact Us</button>
+        </div>
+      </section>
+
+      <div class="modal" id="contactModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+        <div class="modal__backdrop" data-close-modal></div>
+        <div class="modal__dialog" role="document">
+          <button class="modal__close" aria-label="Close" data-close-modal>×</button>
+          <h3 id="contactTitle">Contact Us</h3>
+
+          <form id="contactForm" class="form" novalidate>
+            <div class="form__grid">
+              <div class="field">
+                <label for="firstName">First Name</label>
+                <input id="firstName" name="firstName" type="text" required />
+              </div>
+              <div class="field">
+                <label for="lastName">Last Name</label>
+                <input id="lastName" name="lastName" type="text" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" inputmode="email" required />
+            </div>
+
+            <div class="field">
+              <label for="reason">Reason</label>
+              <textarea id="reason" name="reason" rows="4" required placeholder="Tell me how I can help..."></textarea>
+            </div>
+
+            <div class="form__actions">
+              <button type="submit" class="btn btn--primary">Send</button>
+              <button type="button" class="btn" data-close-modal>Cancel</button>
+            </div>
+          </form>
+
+          <div id="contactThanks" class="form__thanks" hidden>
+            <p>Thanks! I’ll get back to you soon.</p>
+            <button class="btn btn--primary" data-close-modal>Close</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer__inner">
+        <a href="#home" class="footer__brand">Neel Harip</a>
+        <p class="footer__tagline">Coffee, Code, Repeat</p>
+        <div class="footer__social social">
+          <a class="social__link social__link--gh" href="https://github.com/Neel-Dev16" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+          <a class="social__link social__link--li" href="https://www.linkedin.com/in/neel-harip" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+          </a>
+          <a class="social__link social__link--ig" href="https://www.instagram.com/neelharip/" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+        </div>
+        <p class="footer__legal">© <span id="year"></span> • CS409 MP1 Project Demo</p>
+      </div>
+    </footer>
+  </body>
 </html>
